@@ -1,0 +1,6 @@
+{
+  "name": "Envault Sandbox",
+  "description": "An interactive playground, secure local file visualizer, and code browser for the envault developer CLI tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
